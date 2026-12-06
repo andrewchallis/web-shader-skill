@@ -36,6 +36,11 @@ Practical structure for clouds, haze and gas drawn on proxy geometry
   early shows as bands or holes that change with view angle.
 - Jitter the start per pixel (blue noise or a hash) and let temporal
   accumulation or a light blur remove the noise, instead of adding steps.
+  Jitter by the step length at the start point, not the long stride used
+  to cross empty space: with the camera inside the gas, a jitter of one
+  empty-space stride started some pixels before the nearest gas and some
+  past it, which read as speckle (Elsewhere's volume black hole disc,
+  4 Dec 2026).
 
 ## Density shape
 
